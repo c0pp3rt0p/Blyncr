@@ -1,0 +1,49 @@
+# Xcode build artifacts
+build/
+DerivedData/
+*.xcarchive/
+
+# Application bundles (build outputs)
+*.app/
+Blyncr.app/
+BlyncLightMenuApp.app/
+
+# Installers
+*.dmg
+*.pkg
+
+# macOS system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Xcode user-specific files
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+
+# Environment and config files with secrets
+.env
+.env.*
+*.local
+scripts/s3-config.sh
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Claude Code local settings
+.claude/settings.local.json

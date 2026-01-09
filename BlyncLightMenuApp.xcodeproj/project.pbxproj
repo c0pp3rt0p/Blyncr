@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		405205BD2D289BEC00D30130 /* BlyncLightMenuApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BlyncLightMenuApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		405205BD2D289BEC00D30130 /* Blyncr.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Blyncr.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -33,6 +33,7 @@
 			isa = PBXGroup;
 			children = (
 				405205BF2D289BEC00D30130 /* BlyncLightMenuApp */,
+				405205D82D2AFB0A00D30130 /* Frameworks */,
 				405205BE2D289BEC00D30130 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,17 +41,24 @@
 		405205BE2D289BEC00D30130 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				405205BD2D289BEC00D30130 /* BlyncLightMenuApp.app */,
+				405205BD2D289BEC00D30130 /* Blyncr.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		405205D82D2AFB0A00D30130 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		405205BC2D289BEC00D30130 /* BlyncLightMenuApp */ = {
+		405205BC2D289BEC00D30130 /* Blyncr */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 405205CC2D289BED00D30130 /* Build configuration list for PBXNativeTarget "BlyncLightMenuApp" */;
+			buildConfigurationList = 405205CC2D289BED00D30130 /* Build configuration list for PBXNativeTarget "Blyncr" */;
 			buildPhases = (
 				405205B92D289BEC00D30130 /* Sources */,
 				405205BA2D289BEC00D30130 /* Frameworks */,
@@ -63,11 +71,11 @@
 			fileSystemSynchronizedGroups = (
 				405205BF2D289BEC00D30130 /* BlyncLightMenuApp */,
 			);
-			name = BlyncLightMenuApp;
+			name = Blyncr;
 			packageProductDependencies = (
 			);
 			productName = BlyncLightMenuApp;
-			productReference = 405205BD2D289BEC00D30130 /* BlyncLightMenuApp.app */;
+			productReference = 405205BD2D289BEC00D30130 /* Blyncr.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -99,7 +107,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				405205BC2D289BEC00D30130 /* BlyncLightMenuApp */,
+				405205BC2D289BEC00D30130 /* Blyncr */,
 			);
 		};
 /* End PBXProject section */
@@ -163,6 +171,7 @@
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				EXCLUDED_ARCHS = "";
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -181,7 +190,7 @@
 				MACOSX_DEPLOYMENT_TARGET = 15.1;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
-				ONLY_ACTIVE_ARCH = YES;
+				ONLY_ACTIVE_ARCH = NO;
 				SDKROOT = macosx;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
@@ -226,6 +235,7 @@
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				EXCLUDED_ARCHS = "";
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -251,21 +261,28 @@
 				CODE_SIGN_ENTITLEMENTS = BlyncLightMenuApp/BlyncLightMenuApp.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2.2.0;
 				DEVELOPMENT_ASSET_PATHS = "\"BlyncLightMenuApp/Preview Content\"";
 				DEVELOPMENT_TEAM = V2VC2UY8H4;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "$(PROJECT_DIR)/BlyncLightMenuApp/lib/**";
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/BlyncLightMenuApp/lib",
+				);
+				MARKETING_VERSION = 2.2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.ideahydrant.learn.BlyncLightMenuApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(PROJECT_DIR)/$(PROJECT_NAME)/BlyncLightMenu-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
@@ -278,21 +295,28 @@
 				CODE_SIGN_ENTITLEMENTS = BlyncLightMenuApp/BlyncLightMenuApp.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2.2.0;
 				DEVELOPMENT_ASSET_PATHS = "\"BlyncLightMenuApp/Preview Content\"";
 				DEVELOPMENT_TEAM = V2VC2UY8H4;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "$(PROJECT_DIR)/BlyncLightMenuApp/lib/**";
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/BlyncLightMenuApp/lib",
+				);
+				MARKETING_VERSION = 2.2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.ideahydrant.learn.BlyncLightMenuApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(PROJECT_DIR)/$(PROJECT_NAME)/BlyncLightMenu-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
@@ -309,7 +333,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		405205CC2D289BED00D30130 /* Build configuration list for PBXNativeTarget "BlyncLightMenuApp" */ = {
+		405205CC2D289BED00D30130 /* Build configuration list for PBXNativeTarget "Blyncr" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				405205CD2D289BED00D30130 /* Debug */,
